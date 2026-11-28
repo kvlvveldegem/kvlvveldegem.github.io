@@ -66,6 +66,6 @@ author_profile: true
 ## December 2026
 
 - Zondag 20 december - [**Kersthappening** (ism KNA, avond)](/assets/media/agenda/2026-vip-en-kerst.pdf)
-- Woensdag 9 december - **Kookles:** Feestelijke hapjes (kijkles)
-- Donderdag 10 december - **Kookles:** Feestelijke hapjes (kijkles)
-- Maandag 14 december - **Kookles:** Feestelijke hapjes (kijkles)
+- Woensdag 9 december - [**Kookles:** Feestelijke hapjes (kijkles)](/assets/media/agenda/2026-feestelijke-hapjes.pdf)
+- Donderdag 10 december - [**Kookles:** Feestelijke hapjes (kijkles)](/assets/media/agenda/2026-feestelijke-hapjes.pdf)
+- Maandag 14 december - [**Kookles:** Feestelijke hapjes (kijkles)](/assets/media/agenda/2026-feestelijke-hapjes.pdf)
