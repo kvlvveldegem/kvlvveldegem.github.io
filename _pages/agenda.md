@@ -91,10 +91,10 @@ author_profile: true
 
 ## Mei 2027
 
-- Dinsdag 18 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond. (maaltijdsalades)
-- Woensdag 19 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond. (maaltijdsalades)
-- Maandag 24 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond. (maaltijdsalades)
-- Woensdag 26 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond. (maaltijdsalades)
+- Dinsdag 18 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond.
+- Woensdag 19 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond.
+- Maandag 24 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond.
+- Woensdag 26 mei - **Workshop:** Lente op je bord – fris, kleurrijk & gezond.
 
 ## Juni 2027
 
